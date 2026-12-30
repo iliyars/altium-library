@@ -1,0 +1,14 @@
+# Altium Designer local history and recovery files
+[Hh]istory/
+__Previews/
+*.~*
+*.SchLibPreview
+*.PcbLibPreview
+
+# Office temporary lock files
+~$*
+
+# Local OS and editor files
+Thumbs.db
+.DS_Store
+.vscode/

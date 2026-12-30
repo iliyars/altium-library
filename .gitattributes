@@ -1,0 +1,10 @@
+# Let Git detect text while preserving binary Altium and Office files.
+* text=auto
+*.SchLib binary
+*.PcbLib binary
+*.IntLib binary
+*.xlsx binary
+*.xls binary
+*.pdf binary
+*.step binary
+*.stp binary
